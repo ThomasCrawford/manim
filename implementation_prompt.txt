@@ -1,0 +1,9 @@
+Read this spec and implement it in Manim Community Edition.
+
+Requirements:
+- follow the storyboard closely
+- use the preferred Manim tools when reasonable
+- write clean, modular, editable code
+- avoid unnecessary complexity
+- include comments for setup, animation, and final hold
+- do not add extra effects not requested besides the "write" animation 

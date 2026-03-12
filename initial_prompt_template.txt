@@ -1,0 +1,23 @@
+Using spec_template.md, create a new spec sheet in the target location for a college lecture animation.
+
+Goals:
+- prioritize mathematical clarity
+- keep the scene simple and editable
+- make it easy for a coding model to implement in Manim CE
+- do not add flashy effects unless they directly support the math
+
+Please be concrete, especially in:
+- mathematical content
+- storyboard beats
+- on-screen objects
+- animation sequence
+- final resting frame
+- preferred Manim tools
+
+Keep the result concise but implementation-ready.
+
+Topic:
+[describe animation idea here]
+
+Path:
+[path here]
